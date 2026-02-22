@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VORTEX | Comercio Electrónico</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <header>
+    <h1>VORTEX</h1>
+    <nav aria-label="Menú principal">
+        <a href="#">Inicio</a>
+        <a href="#">Catálogo</a>
+        <a href="#">Carrito</a>
+        <a href="#">Contacto</a>
+        <a href="#">Iniciar Sesión</a>
+        <a href="#">Registrarse</a>
+        <a href="#">Panel de administración / Perfil</a>
+    </nav>
+    </header>
+
+<main>
+    <section class="search-bar" aria-label="Barra de búsqueda de productos">
+        <input type="text" placeholder="Buscar productos..." aria-label="Buscar productos">
+        <button>Buscar</button>
+    </section>
+
+    <section aria-label="Catálogo de productos">
+        <h2>Productos Destacados</h2>
+        <div class="product-grid">
+
+        <article class="product-card" tabindex="0">
+            <img src="./img/silla.jpg" alt="Producto 1">
+            <h3>Silla Moderna</h3>
+            <p>$250.000 COP</p>
+            <button>Agregar al carrito</button>
+        </article>
+
+        <article class="product-card" tabindex="0">
+            <img src="./img/lampara.jpg" alt="Producto 2">
+            <h3>Lámpara de Mesa</h3>
+            <p>$180.000 COP</p>
+            <button>Agregar al carrito</button>
+        </article>
+
+        <article class="product-card" tabindex="0">
+            <img src="./img/juegodevasos.jpg" alt="Producto 3">
+            <h3>Juego de Vasos</h3>
+            <p>$90.000 COP</p>
+            <button>Agregar al carrito</button>
+        </article>
+
+        <article class="product-card" tabindex="0">
+            <img src="./img/laptop.jpg" alt="Producto 4">
+            <h3>Laptop A300</h3>
+            <p>$2.800.000 COP</p>
+            <button>Agregar al carrito</button>
+        </article>
+
+        <article class="product-card" tabindex="0">
+            <img src="./img/Arbolnavideño.jpg" alt="Producto 5">
+            <h3>Arbol Navideño</h3>
+            <p>$300.000 COP</p>
+            <button>Agregar al carrito</button>
+        </article>
+
+        <article class="product-card" tabindex="0">
+            <img src="./img/cortinas.jpg" alt="Producto 6">
+            <h3>Cortinas</h3>
+            <p>$100.000 COP</p>
+            <button>Agregar al carrito</button>
+        </article>
+
+        <article class="product-card" tabindex="0">
+            <img src="./img/iphone.jpg" alt="Producto 7">
+            <h3>Iphone 13 pro</h3>
+            <p>$3.500.000 COP</p>
+            <button>Agregar al carrito</button>
+        </article>
+
+        <article class="product-card" tabindex="0">
+            <img src="./img/licuadora.jpg" alt="Producto 8">
+            <h3>Licuadora</h3>
+            <p>$120.000 COP</p>
+            <button>Agregar al carrito</button>
+        </article>
+
+        <article class="product-card" tabindex="0">
+            <img src="./img/zapatos.jpg" alt="Producto 9">
+            <h3>Zapatos</h3>
+            <p>$99.000 COP</p>
+            <button>Agregar al carrito</button>
+        </article>
+
+        <article class="product-card" tabindex="0">
+            <img src="./img/Freidora de aire .jpg" alt="Producto 10">
+            <h3>Freidora de aire</h3>
+            <p>$169.900 COP</p>
+            <button>Agregar al carrito</button>
+        </article>
+    </div>
+    </section>
+</main>
+
+    <!-- ===== Sidebar del Carrito ===== -->
+<div id="cart-sidebar" class="cart-sidebar">
+    <div class="cart-header">
+    <h2>Carrito</h2>
+    <button id="close-cart" aria-label="Cerrar carrito">×</button>
+    </div>
+
+    <div id="cart-items" class="cart-items">
+    <!-- Productos del carrito aquí -->
+    </div>
+
+    <div class="cart-footer">
+    <p>Total: <span id="cart-total">$0</span></p>
+    <button class="checkout-btn">Finalizar Compra</button>
+    </div>
+</div>
+
+<!-- Botón flotante para abrir el carrito -->
+<button id="open-cart" class="cart-floating-btn">🛒</button>
+
+<footer>
+    <p>&copy; 2025 VORTEX | Todos los derechos reservados</p>
+</footer>
+
+
+    <script src="app.js"></script>
+
+</body>
+</html>
